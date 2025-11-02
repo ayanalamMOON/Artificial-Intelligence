@@ -1,0 +1,83 @@
+{
+    "symptom_mappings": {
+        "fever": {
+            "aliases": [
+                "high_temperature",
+                "pyrexia",
+                "hyperthermia"
+            ],
+            "related": [
+                "chills",
+                "sweating",
+                "dehydration"
+            ],
+            "severity_indicators": {
+                "mild": "37.5-38.0°C",
+                "moderate": "38.1-38.9°C",
+                "severe": "≥39.0°C"
+            }
+        },
+        "pain": {
+            "types": [
+                "sharp",
+                "dull",
+                "throbbing",
+                "burning",
+                "stabbing"
+            ],
+            "locations": [
+                "head",
+                "chest",
+                "abdomen",
+                "back",
+                "joints"
+            ],
+            "scales": {
+                "mild": "1-3/10",
+                "moderate": "4-6/10",
+                "severe": "7-10/10"
+            }
+        },
+        "breathing": {
+            "conditions": [
+                "shortness_of_breath",
+                "wheezing",
+                "cough"
+            ],
+            "severity": {
+                "mild": "occurs with exertion",
+                "moderate": "occurs with minimal activity",
+                "severe": "occurs at rest"
+            }
+        }
+    },
+    "diagnostic_patterns": [
+        {
+            "condition": "Cardiac Event",
+            "key_symptoms": [
+                "chest_pain",
+                "shortness_of_breath",
+                "sweating"
+            ],
+            "urgency": "critical"
+        },
+        {
+            "condition": "Respiratory Infection",
+            "key_symptoms": [
+                "cough",
+                "fever",
+                "fatigue"
+            ],
+            "urgency": "high"
+        },
+        {
+            "condition": "Gastrointestinal Issue",
+            "key_symptoms": [
+                "nausea",
+                "vomiting",
+                "abdominal_pain"
+            ],
+            "urgency": "moderate"
+        }
+    ]
+}

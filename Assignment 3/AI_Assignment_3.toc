@@ -1,0 +1,30 @@
+\contentsline {section}{\numberline {1}Unit D: Knowledge Representation and Reasoning}{2}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Q1: Knowledge Representation and Logic}{2}{subsection.1.1}%
+\contentsline {subsubsection}{\numberline {1.1.1}Part (a): Knowledge Representation and Logic Types}{2}{subsubsection.1.1.1}%
+\contentsline {subsubsection}{\numberline {1.1.2}Part (b): First-Order Logic Representation}{4}{subsubsection.1.1.2}%
+\contentsline {subsection}{\numberline {1.2}Q2: Situation Calculus}{6}{subsection.1.2}%
+\contentsline {subsubsection}{\numberline {1.2.1}Part (a): Situation Calculus Explanation}{6}{subsubsection.1.2.1}%
+\contentsline {subsubsection}{\numberline {1.2.2}Part (b): Agent Actions Modeling Example}{8}{subsubsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.3}Q3: Theorem Proving and Planning}{12}{subsection.1.3}%
+\contentsline {subsubsection}{\numberline {1.3.1}Part (a): Theorem Proving and Resolution Principle}{12}{subsubsection.1.3.1}%
+\contentsline {subsubsection}{\numberline {1.3.2}Part (b): Classical vs Partial-Order Planning}{15}{subsubsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.4}Q4: Uncertainty and Bayesian Networks}{19}{subsection.1.4}%
+\contentsline {subsubsection}{\numberline {1.4.1}Part (a): Handling Uncertainty}{19}{subsubsection.1.4.1}%
+\contentsline {subsubsection}{\numberline {1.4.2}Part (b): Bayesian Network Construction and Inference}{21}{subsubsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.5}Q5: Market Basket Analysis}{25}{subsection.1.5}%
+\contentsline {subsubsection}{\numberline {1.5.1}Part (a): Market Basket Analysis and Significance}{25}{subsubsection.1.5.1}%
+\contentsline {subsubsection}{\numberline {1.5.2}Part (b): Association Rule Mining Metrics}{31}{subsubsection.1.5.2}%
+\contentsline {subsection}{\numberline {1.6}Q6: Neural Networks}{36}{subsection.1.6}%
+\contentsline {subsubsection}{\numberline {1.6.1}Part (a): Perceptron}{36}{subsubsection.1.6.1}%
+\contentsline {subsubsection}{\numberline {1.6.2}Part (b): Backpropagation Algorithm}{39}{subsubsection.1.6.2}%
+\contentsline {section}{\numberline {2}Unit F: Natural Language Processing and Applications}{51}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Q7: Natural Language Processing}{51}{subsection.2.1}%
+\contentsline {subsubsection}{\numberline {2.1.1}Part (a): NLP Definition and Challenges}{51}{subsubsection.2.1.1}%
+\contentsline {subsubsection}{\numberline {2.1.2}Part (b): Syntactic vs Semantic Analysis}{52}{subsubsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.2}Q8: Expert Systems}{56}{subsection.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.1}Part (a): Expert System Architecture}{56}{subsubsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.2}Part (b): Knowledge Acquisition and Inference}{57}{subsubsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.3}Q9: Robotics and AI Integration}{62}{subsection.2.3}%
+\contentsline {subsubsection}{\numberline {2.3.1}Part (a): AI in Robotics Planning}{62}{subsubsection.2.3.1}%
+\contentsline {subsubsection}{\numberline {2.3.2}Part (b): Real-world NLP and Robotics Applications}{64}{subsubsection.2.3.2}%
+\contentsline {section}{\numberline {3}References}{69}{section.3}%

@@ -1,0 +1,85 @@
+{
+    "symptoms": {
+        "neurological": [
+            "dizziness",
+            "confusion",
+            "memory_loss",
+            "numbness",
+            "tingling",
+            "seizures",
+            "tremor"
+        ],
+        "psychological": [
+            "anxiety",
+            "depression",
+            "mood_swings",
+            "irritability",
+            "panic_attacks",
+            "insomnia",
+            "nightmares"
+        ],
+        "dermatological": [
+            "rash",
+            "itching",
+            "skin_lesions",
+            "hives",
+            "dry_skin",
+            "skin_discoloration",
+            "hair_loss"
+        ],
+        "musculoskeletal": [
+            "joint_stiffness",
+            "muscle_cramps",
+            "back_pain",
+            "neck_pain",
+            "joint_swelling",
+            "limited_mobility"
+        ]
+    },
+    "symptom_severity_mapping": {
+        "mild": [
+            "slight",
+            "minor",
+            "barely noticeable"
+        ],
+        "moderate": [
+            "noticeable",
+            "bothersome",
+            "interfering"
+        ],
+        "severe": [
+            "intense",
+            "debilitating",
+            "unbearable"
+        ]
+    },
+    "common_combinations": [
+        {
+            "name": "Migraine Pattern",
+            "symptoms": [
+                "headache",
+                "nausea",
+                "light_sensitivity",
+                "sound_sensitivity"
+            ]
+        },
+        {
+            "name": "Anxiety Disorder",
+            "symptoms": [
+                "anxiety",
+                "rapid_heartbeat",
+                "sweating",
+                "tremor"
+            ]
+        },
+        {
+            "name": "Allergic Reaction",
+            "symptoms": [
+                "rash",
+                "itching",
+                "swelling",
+                "difficulty_breathing"
+            ]
+        }
+    ]
+}

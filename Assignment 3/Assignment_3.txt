@@ -1,0 +1,57 @@
+Assignment
+
+Course Title: Artificial Intelligence
+Support your answers with suitable examples, diagrams, or pseudo-code wherever applicable.
+
+Be clear and concise in your explanations.
+
+Unit D: Knowledge Representation and Reasoning
+
+Q1.
+a) Define Knowledge Representation. Explain the difference between Propositional Logic and First-Order Logic with suitable examples.
+b) Represent the following statements using First-Order Logic:
+i. Every student who studies hard passes the exam.
+ii. Some teachers teach Artificial Intelligence.
+(5 Marks)
+
+Q2.
+a) Explain Situation Calculus. How is it used in representing dynamic worlds in AI?
+b) Write an example scenario showing how an agent’s actions can be modeled using situation calculus.
+(5 Marks)
+
+Q3.
+a) What is Theorem Proving in AI? Describe the resolution principle used for theorem proving in propositional logic.
+b) Differentiate between Classical Planning and Partial-Order Planning.
+(5 Marks)
+
+Q4.
+a) Explain how Uncertainty is handled in AI using Probability and Bayesian Networks.
+b) Construct a simple Bayesian Network to represent the probability of a person having a fever given they have the flu. Show how inference can be performed.
+(5 Marks)
+
+Q5.
+a) What is Market Basket Analysis? Explain its significance in unsupervised learning with a suitable example.
+b) Define support, confidence, and lift in the context of association rule mining.
+(5 Marks)
+
+Q6.
+a) Explain the working of a Perceptron with a neat diagram.
+b) Describe the Backpropagation algorithm used in training multi-layer neural networks.
+(5 Marks)
+
+Unit F: Natural Language Processing and Applications
+
+Q7.
+a) Define Natural Language Processing (NLP). What are the major challenges in NLP?
+b) Explain the difference between syntactic and semantic analysis in NLP with examples.
+(5 Marks)
+
+Q8.
+a) Discuss the architecture and working of an Expert System.
+b) Explain how knowledge acquisition and inference mechanisms are handled in Expert Systems.
+(5 Marks)
+
+Q9.
+a) Describe how Robotics uses concepts from AI for planning and decision-making.
+b) Give two real-world applications of NLP and Robotics integration.
+(5 Marks)

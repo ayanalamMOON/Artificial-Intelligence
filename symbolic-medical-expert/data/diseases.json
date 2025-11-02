@@ -1,0 +1,652 @@
+{
+    "diseases": [
+        {
+            "name": "Pneumonia",
+            "category": "respiratory",
+            "required": [
+                "fever",
+                "cough",
+                "shortness_of_breath"
+            ],
+            "optional": [
+                "chest_pain",
+                "fatigue",
+                "chills"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "difficulty_breathing",
+                "high_fever"
+            ],
+            "severity": "high",
+            "prior": 0.3,
+            "advice": "Seek immediate medical attention. Chest X-ray and antibiotics needed."
+        },
+        {
+            "name": "Common Cold",
+            "category": "respiratory",
+            "required": [
+                "cough",
+                "runny_nose"
+            ],
+            "optional": [
+                "fever",
+                "sore_throat",
+                "sneezing",
+                "nasal_congestion"
+            ],
+            "exclusions": [],
+            "red_flags": [],
+            "severity": "low",
+            "prior": 0.7,
+            "advice": "Rest, fluids, OTC medicines. Usually resolves in 7-10 days."
+        },
+        {
+            "name": "Bronchitis",
+            "category": "respiratory",
+            "required": [
+                "cough",
+                "sputum_production"
+            ],
+            "optional": [
+                "fever",
+                "chest_discomfort",
+                "fatigue"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "difficulty_breathing"
+            ],
+            "severity": "medium",
+            "prior": 0.4,
+            "advice": "Rest, fluids. See doctor if symptoms worsen or persist."
+        },
+        {
+            "name": "Asthma Attack",
+            "category": "respiratory",
+            "required": [
+                "shortness_of_breath",
+                "wheezing"
+            ],
+            "optional": [
+                "chest_tightness",
+                "cough"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "difficulty_breathing",
+                "severe_wheezing"
+            ],
+            "severity": "high",
+            "prior": 0.25,
+            "advice": "Use rescue inhaler immediately. Seek emergency care if severe."
+        },
+        {
+            "name": "Heart Attack",
+            "category": "cardiovascular",
+            "required": [
+                "chest_pain",
+                "shortness_of_breath"
+            ],
+            "optional": [
+                "sweating",
+                "nausea",
+                "dizziness",
+                "arm_pain"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "severe_chest_pain",
+                "difficulty_breathing"
+            ],
+            "severity": "critical",
+            "prior": 0.05,
+            "advice": "Call emergency services immediately! This is a medical emergency."
+        },
+        {
+            "name": "Hypertension",
+            "category": "cardiovascular",
+            "required": [
+                "headache"
+            ],
+            "optional": [
+                "dizziness",
+                "fatigue",
+                "blurred_vision"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "severe_headache",
+                "chest_pain"
+            ],
+            "severity": "medium",
+            "prior": 0.4,
+            "advice": "Monitor blood pressure regularly. Lifestyle changes and medication as needed."
+        },
+        {
+            "name": "Angina",
+            "category": "cardiovascular",
+            "required": [
+                "chest_pain"
+            ],
+            "optional": [
+                "shortness_of_breath",
+                "fatigue",
+                "arm_pain"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "severe_chest_pain"
+            ],
+            "severity": "high",
+            "prior": 0.2,
+            "advice": "Rest and use prescribed medication. Seek medical attention if persistent."
+        },
+        {
+            "name": "Food Poisoning",
+            "category": "gastrointestinal",
+            "required": [
+                "nausea",
+                "vomiting",
+                "diarrhea"
+            ],
+            "optional": [
+                "abdominal_pain",
+                "fever",
+                "cramping"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "severe_dehydration",
+                "blood_in_stool"
+            ],
+            "severity": "medium",
+            "prior": 0.3,
+            "advice": "Hydration with ORS. Avoid solid food initially. Medical attention if severe."
+        },
+        {
+            "name": "Gastroenteritis",
+            "category": "gastrointestinal",
+            "required": [
+                "diarrhea",
+                "abdominal_pain"
+            ],
+            "optional": [
+                "nausea",
+                "vomiting",
+                "fever",
+                "cramping"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "severe_dehydration",
+                "blood_in_stool"
+            ],
+            "severity": "medium",
+            "prior": 0.35,
+            "advice": "Oral rehydration; urgent care if severe or unable to keep fluids down."
+        },
+        {
+            "name": "Peptic Ulcer",
+            "category": "gastrointestinal",
+            "required": [
+                "abdominal_pain"
+            ],
+            "optional": [
+                "nausea",
+                "bloating",
+                "heartburn",
+                "loss_of_appetite"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "black_stools",
+                "vomiting_blood"
+            ],
+            "severity": "medium",
+            "prior": 0.2,
+            "advice": "Avoid NSAIDs and spicy food. Medical evaluation needed for proper treatment."
+        },
+        {
+            "name": "Irritable Bowel Syndrome",
+            "category": "gastrointestinal",
+            "required": [
+                "abdominal_pain",
+                "changed_bowel_habits"
+            ],
+            "optional": [
+                "bloating",
+                "gas",
+                "cramping"
+            ],
+            "exclusions": [
+                "fever",
+                "blood_in_stool"
+            ],
+            "red_flags": [],
+            "severity": "low",
+            "prior": 0.3,
+            "advice": "Dietary modifications, stress management. Consult gastroenterologist."
+        },
+        {
+            "name": "Migraine",
+            "category": "neurological",
+            "required": [
+                "headache",
+                "sensitivity_to_light"
+            ],
+            "optional": [
+                "nausea",
+                "vomiting",
+                "sensitivity_to_sound"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "sudden_severe_headache",
+                "confusion"
+            ],
+            "severity": "medium",
+            "prior": 0.4,
+            "advice": "Dark room, rest. Consult neurologist if frequent or severe."
+        },
+        {
+            "name": "Tension Headache",
+            "category": "neurological",
+            "required": [
+                "headache"
+            ],
+            "optional": [
+                "neck_pain",
+                "fatigue",
+                "muscle_tension"
+            ],
+            "exclusions": [
+                "sensitivity_to_light",
+                "nausea"
+            ],
+            "red_flags": [],
+            "severity": "low",
+            "prior": 0.6,
+            "advice": "Rest, stress management, OTC pain relievers. Relaxation techniques."
+        },
+        {
+            "name": "Stroke",
+            "category": "neurological",
+            "required": [
+                "confusion",
+                "difficulty_speaking"
+            ],
+            "optional": [
+                "headache",
+                "dizziness",
+                "weakness",
+                "numbness"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "sudden_confusion",
+                "difficulty_speaking",
+                "facial_drooping"
+            ],
+            "severity": "critical",
+            "prior": 0.02,
+            "advice": "Emergency medical attention immediately! Time is critical for treatment."
+        },
+        {
+            "name": "Seizure Disorder",
+            "category": "neurological",
+            "required": [
+                "seizures"
+            ],
+            "optional": [
+                "confusion",
+                "memory_loss",
+                "fatigue"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "prolonged_seizure",
+                "multiple_seizures"
+            ],
+            "severity": "high",
+            "prior": 0.1,
+            "advice": "Immediate medical evaluation. Avoid triggers and follow medication regimen."
+        },
+        {
+            "name": "Dengue",
+            "category": "infectious",
+            "required": [
+                "fever",
+                "headache",
+                "body_pain"
+            ],
+            "optional": [
+                "skin_rash",
+                "nausea",
+                "joint_pain",
+                "eye_pain"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "bleeding",
+                "plasma_leakage",
+                "severe_abdominal_pain"
+            ],
+            "severity": "high",
+            "prior": 0.2,
+            "advice": "Avoid NSAIDs; hydration; platelet monitoring as per clinician guidance."
+        },
+        {
+            "name": "Malaria",
+            "category": "infectious",
+            "required": [
+                "fever",
+                "chills"
+            ],
+            "optional": [
+                "headache",
+                "sweating",
+                "muscle_pain",
+                "fatigue"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "high_fever",
+                "confusion",
+                "convulsions"
+            ],
+            "severity": "high",
+            "prior": 0.18,
+            "advice": "Malaria smear/rapid test recommended in endemic areas. Immediate treatment needed."
+        },
+        {
+            "name": "Typhoid",
+            "category": "infectious",
+            "required": [
+                "fever",
+                "abdominal_pain"
+            ],
+            "optional": [
+                "headache",
+                "diarrhea",
+                "rose_spots",
+                "weakness"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "high_fever",
+                "confusion",
+                "severe_abdominal_pain"
+            ],
+            "severity": "high",
+            "prior": 0.15,
+            "advice": "Diagnostic testing and antibiotics as per local guidelines. Isolation may be needed."
+        },
+        {
+            "name": "Viral Flu",
+            "category": "infectious",
+            "required": [
+                "fever",
+                "body_pain",
+                "fatigue"
+            ],
+            "optional": [
+                "cough",
+                "headache",
+                "sore_throat",
+                "runny_nose"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "difficulty_breathing",
+                "persistent_high_fever"
+            ],
+            "severity": "medium",
+            "prior": 0.5,
+            "advice": "Rest, fluids, antiviral medication if prescribed. Usually resolves in 1-2 weeks."
+        },
+        {
+            "name": "COVID-19",
+            "category": "infectious",
+            "required": [
+                "fever",
+                "cough"
+            ],
+            "optional": [
+                "loss_of_taste",
+                "loss_of_smell",
+                "fatigue",
+                "body_pain"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "difficulty_breathing",
+                "chest_pain",
+                "confusion"
+            ],
+            "severity": "medium",
+            "prior": 0.3,
+            "advice": "Isolate, rest, monitor symptoms. Seek medical care if breathing difficulties."
+        },
+        {
+            "name": "Sinusitis",
+            "category": "ENT",
+            "required": [
+                "nasal_congestion",
+                "facial_pain"
+            ],
+            "optional": [
+                "headache",
+                "fever",
+                "thick_nasal_discharge",
+                "reduced_smell"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "severe_facial_pain",
+                "high_fever"
+            ],
+            "severity": "medium",
+            "prior": 0.3,
+            "advice": "Decongestants, warm compress. Antibiotics if bacterial infection suspected."
+        },
+        {
+            "name": "Allergic Rhinitis",
+            "category": "ENT",
+            "required": [
+                "sneezing",
+                "runny_nose"
+            ],
+            "optional": [
+                "nasal_congestion",
+                "itchy_eyes",
+                "watery_eyes"
+            ],
+            "exclusions": [
+                "fever"
+            ],
+            "red_flags": [],
+            "severity": "low",
+            "prior": 0.45,
+            "advice": "Allergen avoidance; antihistamines or nasal steroids as advised."
+        },
+        {
+            "name": "Strep Throat",
+            "category": "ENT",
+            "required": [
+                "sore_throat",
+                "fever"
+            ],
+            "optional": [
+                "swollen_lymph_nodes",
+                "white_patches_throat",
+                "difficulty_swallowing"
+            ],
+            "exclusions": [
+                "cough",
+                "runny_nose"
+            ],
+            "red_flags": [
+                "difficulty_breathing",
+                "severe_difficulty_swallowing"
+            ],
+            "severity": "medium",
+            "prior": 0.25,
+            "advice": "Throat culture recommended; antibiotics if positive for strep bacteria."
+        },
+        {
+            "name": "Anemia",
+            "category": "general",
+            "required": [
+                "fatigue"
+            ],
+            "optional": [
+                "dizziness",
+                "shortness_of_breath",
+                "pale_skin",
+                "weakness"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "severe_fatigue",
+                "chest_pain"
+            ],
+            "severity": "medium",
+            "prior": 0.25,
+            "advice": "Blood test (CBC) recommended; address iron deficiency and underlying causes."
+        },
+        {
+            "name": "Diabetes",
+            "category": "endocrine",
+            "required": [
+                "frequent_urination",
+                "excessive_thirst"
+            ],
+            "optional": [
+                "fatigue",
+                "blurred_vision",
+                "slow_healing",
+                "weight_loss"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "very_high_blood_sugar",
+                "ketoacidosis_symptoms"
+            ],
+            "severity": "medium",
+            "prior": 0.15,
+            "advice": "Blood glucose test required; lifestyle changes and medication management."
+        },
+        {
+            "name": "Hyperthyroidism",
+            "category": "endocrine",
+            "required": [
+                "weight_loss",
+                "rapid_heartbeat"
+            ],
+            "optional": [
+                "anxiety",
+                "sweating",
+                "tremors",
+                "fatigue"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "severe_rapid_heartbeat",
+                "thyroid_storm"
+            ],
+            "severity": "medium",
+            "prior": 0.1,
+            "advice": "Thyroid function tests needed; medication and regular monitoring required."
+        },
+        {
+            "name": "Anxiety Disorder",
+            "category": "psychiatric",
+            "required": [
+                "excessive_worry",
+                "restlessness"
+            ],
+            "optional": [
+                "fatigue",
+                "difficulty_concentrating",
+                "muscle_tension",
+                "sleep_disturbances"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "panic_attacks",
+                "severe_anxiety"
+            ],
+            "severity": "medium",
+            "prior": 0.3,
+            "advice": "Stress management, counseling, medication if needed. Professional mental health support."
+        },
+        {
+            "name": "Depression",
+            "category": "psychiatric",
+            "required": [
+                "persistent_sadness",
+                "loss_of_interest"
+            ],
+            "optional": [
+                "fatigue",
+                "sleep_disturbances",
+                "appetite_changes",
+                "hopelessness"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "suicidal_thoughts",
+                "severe_depression"
+            ],
+            "severity": "medium",
+            "prior": 0.25,
+            "advice": "Professional counseling and treatment recommended. Mental health support essential."
+        },
+        {
+            "name": "Urinary Tract Infection",
+            "category": "urological",
+            "required": [
+                "painful_urination",
+                "frequent_urination"
+            ],
+            "optional": [
+                "lower_abdominal_pain",
+                "cloudy_urine",
+                "strong_urine_odor"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "fever",
+                "back_pain",
+                "blood_in_urine"
+            ],
+            "severity": "medium",
+            "prior": 0.3,
+            "advice": "Urine test required; antibiotics usually prescribed. Increase fluid intake."
+        },
+        {
+            "name": "Kidney Stones",
+            "category": "urological",
+            "required": [
+                "severe_back_pain",
+                "painful_urination"
+            ],
+            "optional": [
+                "nausea",
+                "vomiting",
+                "blood_in_urine",
+                "frequent_urination"
+            ],
+            "exclusions": [],
+            "red_flags": [
+                "severe_pain",
+                "inability_to_urinate",
+                "high_fever"
+            ],
+            "severity": "high",
+            "prior": 0.1,
+            "advice": "Pain management, increased fluids. Medical evaluation and possible intervention needed."
+        }
+    ]
+}

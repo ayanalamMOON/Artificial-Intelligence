@@ -1,0 +1,79 @@
+Assignment on Artificial Intelligence
+
+Part A: Intelligent Agents
+
+1. Introduction to Agents
+
+Define an Agent in Artificial Intelligence.
+
+Explain the structure of an agent (Agent = Architecture + Program).
+
+2. Types of Agents
+
+Write short notes on the following with suitable examples:
+
+a) Simple Reflex Agent
+
+b) Model-based Reflex Agent
+
+c) Goal-based Agent
+
+d) Utility-based Agent
+
+e) Learning Agent
+
+Part B: Searching Algorithms
+
+3. Searching Fundamentals
+
+Define Search Algorithm in Al.
+
+Differentiate between Uninformed (Blind) Search and Informed (Heuristic) Search.
+
+State real-world applications of searching techniques.
+
+4. Uninformed Search Algorithms
+
+(a) Explain Depth-First Search (DFS) with an example graph.
+
+(b) Explain Breadth-First Search (BFS) with an example.
+
+(c) Explain Iterative Deepening Search.
+
+(d) Explain Bidirectional Search.
+
+Write Python code for DFS and BFS.
+
+5. Informed Search Algorithms
+
+(a) Explain A* algorithm with an example and Python implementation.
+
+(b) Explain AO* algorithm with an example and Python implementation.
+
+Part C: Machine Learning Algorithms
+
+6. Binary Tree
+
+Define a Binary Tree and its properties.
+
+Write a Python program to implement a Binary Tree with insertion and traversal.
+
+7. Support Vector Machine (SVM)
+
+Explain SVM Algorithm in detail.
+
+What are the applications of SVM in real life?
+
+Write Python code using scikit-learn to implement a simple SVM classifier.
+
+Part D: Assignment Questions
+
+8. Descriptive Questions
+
+Q1: Compare BFS, DFS, and Iterative Deepening Search with respect to time complexity, space complexity, and completeness.
+
+Q2: Differentiate between A* and AO* search algorithms with examples.
+
+Q3: Explain how Agents in Al can be applied in real-world systems like self-driving cars or medical diagnosis. Q4: Construct a Binary Tree for the following input: [10, 5, 15, 3, 7, 12, 20] and show Inorder, Preorder, and Postorder traversal.
+
+Q5: Explain how SVM separates classes using a hyperplane. Give an example with a 2D dataset.
