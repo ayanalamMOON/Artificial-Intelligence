@@ -284,14 +284,14 @@ Situation Calculus was introduced by John McCarthy in 1963 as one of the earlies
 
 \begin{enumerate}
     \item \textbf{Original Formulation (1963):} McCarthy introduced the basic concept of situations as "snapshots" of the world state, with actions as functions mapping situations to situations.
-    
+
     \item \textbf{Frame Problem Recognition (1969):} McCarthy and Hayes identified the frame problem - the challenge of efficiently representing what doesn't change when an action occurs. In a world with $n$ fluents and $m$ actions, naively we might need $O(n \times m)$ frame axioms.
-    
+
     \item \textbf{Successor State Axioms (1987):} Ray Reiter's solution provided a systematic way to solve the frame problem using successor state axioms, which we discussed earlier with the formula:
     \begin{equation}
     F(do(a,s)) \leftrightarrow \gamma_F^+(a,s) \lor (F(s) \land \neg \gamma_F^-(a,s))
     \end{equation}
-    
+
     \item \textbf{Modern Extensions:} Contemporary research has extended Situation Calculus to handle concurrent actions, continuous change, sensing actions, and probabilistic effects.
 \end{enumerate}
 
@@ -331,17 +331,17 @@ Situation Calculus supports various types of reasoning:
     \begin{equation}
     S_0, [a_1, a_2, \ldots, a_n] \vdash F(do(a_n, \ldots do(a_2, do(a_1, S_0))))
     \end{equation}
-    
+
     \item \textbf{Planning:} Find action sequence to achieve goal from initial state
     \begin{equation}
     S_0, Goal(s) \vdash \exists a_1, \ldots, a_n \, Goal(do(a_n, \ldots do(a_1, S_0)))
     \end{equation}
-    
+
     \item \textbf{Postdiction:} Given final state, determine possible initial states
     \begin{equation}
     S_n, [a_1, a_2, \ldots, a_n] \vdash S_0
     \end{equation}
-    
+
     \item \textbf{Explanation:} Given initial and final states, find action sequence
     \begin{equation}
     S_0, S_n \vdash [a_1, a_2, \ldots, a_k] \text{ such that } S_n = do(a_k, \ldots do(a_1, S_0))
@@ -443,11 +443,11 @@ When implementing Situation Calculus systems, several practical considerations a
 
 \begin{enumerate}
     \item \textbf{State Space Explosion:} The number of possible situations grows exponentially with the number of actions. For a domain with $n$ actions and depth $d$, we have $O(n^d)$ possible situations. Efficient search strategies and heuristics are essential.
-    
+
     \item \textbf{Partial Observability:} In real-world scenarios, the agent may not have complete knowledge of the current situation. This requires extending the formalism to handle sensing actions and knowledge states.
-    
+
     \item \textbf{Continuous Change:} Classical Situation Calculus handles discrete actions, but many real-world phenomena involve continuous change (e.g., battery draining continuously, not in discrete steps). Hybrid approaches combine discrete and continuous reasoning.
-    
+
     \item \textbf{Concurrent Actions:} Multiple agents may perform actions simultaneously. This requires careful modeling of action interactions and synchronization.
 \end{enumerate}
 
@@ -595,7 +595,7 @@ Converting formulas to Conjunctive Normal Form (CNF) is essential for resolution
     \alpha \leftrightarrow \beta &\equiv (\alpha \rightarrow \beta) \land (\beta \rightarrow \alpha)\\
     &\equiv (\neg \alpha \lor \beta) \land (\neg \beta \lor \alpha)
     \end{align*}
-    
+
     \item \textbf{Move Negation Inward (De Morgan's Laws):}
     \begin{align*}
     \neg(\alpha \land \beta) &\equiv \neg \alpha \lor \neg \beta\\
@@ -604,18 +604,18 @@ Converting formulas to Conjunctive Normal Form (CNF) is essential for resolution
     \neg \forall x \, \alpha &\equiv \exists x \, \neg \alpha\\
     \neg \exists x \, \alpha &\equiv \forall x \, \neg \alpha
     \end{align*}
-    
+
     \item \textbf{Standardize Variables:} Rename variables so each quantifier has unique variable
-    
+
     \item \textbf{Skolemize:} Remove existential quantifiers by introducing Skolem functions
-    
+
     \item \textbf{Drop Universal Quantifiers:} All remaining variables are implicitly universally quantified
-    
+
     \item \textbf{Distribute OR over AND:}
     \begin{equation}
     \alpha \lor (\beta \land \gamma) \equiv (\alpha \lor \beta) \land (\alpha \lor \gamma)
     \end{equation}
-    
+
     \item \textbf{Flatten:} Express as set of clauses (disjunctions of literals)
 \end{enumerate}
 
@@ -888,7 +888,7 @@ A Bayesian Network (also called Belief Network) is a directed acyclic graph (DAG
         \item Cannot be reduced with more information
         \item Requires probabilistic modeling
     \end{itemize}
-    
+
     \item \textbf{Epistemic Uncertainty (Reducible):}
     \begin{itemize}
         \item Uncertainty due to lack of knowledge
@@ -896,7 +896,7 @@ A Bayesian Network (also called Belief Network) is a directed acyclic graph (DAG
         \item Can be reduced by gathering more data
         \item Addressed through learning and inference
     \end{itemize}
-    
+
     \item \textbf{Ambiguity (Semantic Uncertainty):}
     \begin{itemize}
         \item Multiple valid interpretations
@@ -930,13 +930,13 @@ Probability theory has become the dominant framework for uncertainty in AI becau
 
 \begin{enumerate}
     \item \textbf{Normative Framework:} Cox's theorem shows that any consistent system of plausible reasoning must be isomorphic to probability theory
-    
+
     \item \textbf{Compositionality:} Probabilities of complex events can be computed from simpler components using chain rule and marginalization
-    
+
     \item \textbf{Learning from Data:} Maximum likelihood and Bayesian methods provide principled approaches to parameter estimation
-    
+
     \item \textbf{Decision Making:} Expected utility theory provides optimal decision-making framework given probabilistic beliefs
-    
+
     \item \textbf{Calibration:} Probabilities can be calibrated to match long-run frequencies
 \end{enumerate}
 
@@ -1155,30 +1155,30 @@ A rule has form $X \Rightarrow Y$ where:
     \text{conv}(X \Rightarrow Y) = \frac{1 - \text{supp}(Y)}{1 - \text{conf}(X \Rightarrow Y)}
     \end{equation}
     Measures dependency of consequent on antecedent. Ranges from 0 to $\infty$.
-    
+
     \item \textbf{Leverage:}
     \begin{equation}
     \text{lev}(X \Rightarrow Y) = \text{supp}(X \cup Y) - \text{supp}(X) \times \text{supp}(Y)
     \end{equation}
     Difference between observed and expected frequency under independence.
-    
+
     \item \textbf{Jaccard Index:}
     \begin{equation}
     J(X, Y) = \frac{|X \cap Y|}{|X \cup Y|} = \frac{\text{supp}(X \cup Y)}{\text{supp}(X) + \text{supp}(Y) - \text{supp}(X \cup Y)}
     \end{equation}
     Similarity measure between two itemsets.
-    
+
     \item \textbf{Cosine Similarity:}
     \begin{equation}
     \cos(X, Y) = \frac{\text{supp}(X \cup Y)}{\sqrt{\text{supp}(X) \times \text{supp}(Y)}}
     \end{equation}
-    
+
     \item \textbf{Kulczynski Measure:}
     \begin{equation}
     \text{Kulc}(X, Y) = \frac{1}{2}\left(\frac{\text{supp}(X \cup Y)}{\text{supp}(X)} + \frac{\text{supp}(X \cup Y)}{\text{supp}(Y)}\right)
     \end{equation}
     Average of conditional probabilities.
-    
+
     \item \textbf{Imbalance Ratio:}
     \begin{equation}
     IR(X, Y) = \frac{|\text{supp}(X) - \text{supp}(Y)|}{\text{supp}(X) + \text{supp}(Y) - \text{supp}(X \cup Y)}
@@ -1294,7 +1294,7 @@ For each candidate $c \in C_k$, check all $(k-1)$-subsets:
         \item Reduces lookup from $O(m)$ to $O(\log m)$ average
         \item Hash function: $h(i) = i \mod \text{bucket\_size}$
     \end{itemize}
-    
+
     \item \textbf{Transaction Projection:}
     \begin{itemize}
         \item For level $k$, only items in $L_{k-1}$ are relevant
@@ -1302,14 +1302,14 @@ For each candidate $c \in C_k$, check all $(k-1)$-subsets:
         \item Reduces transaction size progressively
         \item Example: $\{A, B, C, D, E\} \xrightarrow{\text{project}} \{A, B, C\}$ if only $A, B, C$ are frequent
     \end{itemize}
-    
+
     \item \textbf{Dynamic Itemset Counting:}
     \begin{itemize}
         \item Start counting new candidates before completing current level
         \item Reduces number of database scans
         \item Trade-off: complexity vs. efficiency
     \end{itemize}
-    
+
     \item \textbf{Sampling:}
     \begin{itemize}
         \item Mine frequent itemsets from sample of transactions
@@ -1317,7 +1317,7 @@ For each candidate $c \in C_k$, check all $(k-1)$-subsets:
         \item Sample size: $s = \frac{1}{\epsilon^2} \ln\frac{2}{\delta}$ for accuracy $\epsilon$ and confidence $1-\delta$
         \item Probabilistic guarantee: Found itemsets are frequent with probability $1-\delta$
     \end{itemize}
-    
+
     \item \textbf{Partitioning:}
     \begin{itemize}
         \item Divide database into $p$ partitions
@@ -1855,15 +1855,15 @@ Therefore: $k\gamma \leq \sqrt{k}R \Rightarrow k \leq \frac{R^2}{\gamma^2}$
     \mathbf{w}_{\text{avg}} = \frac{1}{T \cdot m} \sum_{t=1}^{T} \sum_{i=1}^{m} \mathbf{w}^{(t,i)}
     \end{equation}
     Improves generalization, commonly used in NLP
-    
+
     \item \textbf{Voted Perceptron:} Keeps distinct weight vectors with vote counts
-    
+
     \item \textbf{Kernel Perceptron:} Uses kernel trick for non-linear decision boundaries
     \begin{equation}
     f(\mathbf{x}) = \text{sign}\left(\sum_{i=1}^{m} \alpha_i y^{(i)} K(\mathbf{x}^{(i)}, \mathbf{x}) + b\right)
     \end{equation}
     where $K(\cdot, \cdot)$ is kernel function (RBF, polynomial, etc.)
-    
+
     \item \textbf{Passive-Aggressive Algorithm:} Variant for online learning with margins
 \end{enumerate}
 
