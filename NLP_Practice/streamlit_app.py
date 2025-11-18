@@ -16,7 +16,7 @@ import json
 # Page configuration
 st.set_page_config(
     page_title="YouTube Sentiment Analyzer",
-    page_icon="🎬",
+    page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -250,12 +250,12 @@ def display_comment_card(comment, index, badge_type="positive"):
 
 def main():
     # Header
-    st.markdown('<p class="main-header">🎬 YouTube Sentiment Analyzer</p>', unsafe_allow_html=True)
+    st.markdown('<p class="main-header">YouTube Sentiment Analyzer</p>', unsafe_allow_html=True)
     st.markdown("### Analyze audience sentiment from YouTube video comments using AI")
 
     # Sidebar
     with st.sidebar:
-        st.header("⚙️ Settings")
+        st.header("Settings")
 
         video_url = st.text_input(
             "YouTube Video URL",
@@ -281,7 +281,7 @@ def main():
         enable_emotions = st.checkbox("Enable Emotion Detection", value=True)
         enable_toxicity = st.checkbox("Enable Toxicity Detection", value=True)
 
-        analyze_button = st.button("🚀 Analyze Comments", type="primary", width="stretch")
+        analyze_button = st.button("Analyze Comments", type="primary", width="stretch")
 
         st.markdown("---")
         st.markdown("### About")
@@ -294,14 +294,14 @@ def main():
 
     # Main content
     if analyze_button and video_url:
-        with st.spinner("🔍 Fetching video data..."):
+        with st.spinner("Fetching video data..."):
             fetcher = YouTubeFetcher()
 
             # Get metadata
             metadata = fetcher.get_video_metadata(video_url)
 
             if metadata:
-                st.success(f"✅ Found: **{metadata['title']}**")
+                st.success(f"Found: **{metadata['title']}**")
                 col1, col2, col3 = st.columns(3)
                 with col1:
                     st.metric("Channel", metadata['channel'])
@@ -318,14 +318,14 @@ def main():
                 comments = fetcher.get_comments_ytdlp(video_url, max_comments)
 
             if not comments:
-                st.error("❌ No comments found. Try a different video or enable comments.")
+                st.error("No comments found. Try a different video or enable comments.")
                 return
 
             # Filter valid comments
             valid_comments = [c for c in comments if c.get('text', '').strip()]
-            st.info(f"📊 Analyzing {len(valid_comments)} comments...")
+            st.info(f"Analyzing {len(valid_comments)} comments...")
 
-        with st.spinner("🤖 Running AI analysis..."):
+        with st.spinner("Running AI analysis..."):
             # Analyze
             analyzer = SentimentAnalyzer(
                 enable_emotions=enable_emotions,
@@ -335,13 +335,13 @@ def main():
             results_df = analyzer.analyze_comments(valid_comments)
             stats = analyzer.get_summary_stats(results_df)
 
-        st.success("✨ Analysis Complete!")
+        st.success("Analysis Complete!")
 
         # Display results
         st.markdown("---")
 
         # Overview metrics
-        st.markdown('<p class="sub-header">📈 Overview</p>', unsafe_allow_html=True)
+        st.markdown('<p class="sub-header">Overview</p>', unsafe_allow_html=True)
 
         col1, col2, col3, col4 = st.columns(4)
         with col1:
@@ -363,7 +363,7 @@ def main():
 
         # Charts row 1
         st.markdown("---")
-        st.markdown('<p class="sub-header">📊 Visual Analysis</p>', unsafe_allow_html=True)
+        st.markdown('<p class="sub-header">Visual Analysis</p>', unsafe_allow_html=True)
 
         col1, col2 = st.columns(2)
 
@@ -397,14 +397,14 @@ def main():
 
         # Detailed stats
         st.markdown("---")
-        st.markdown('<p class="sub-header">📋 Detailed Statistics</p>', unsafe_allow_html=True)
+        st.markdown('<p class="sub-header">Detailed Statistics</p>', unsafe_allow_html=True)
 
         tab1, tab2, tab3, tab4, tab5 = st.tabs([
-            "🟢 Positive Comments",
-            "🔴 Negative Comments",
-            "⚠️ Toxic Comments",
-            "💖 Top Engaging",
-            "📊 Raw Data"
+            "Positive Comments",
+            "Negative Comments",
+            "Toxic Comments",
+            "Top Engaging",
+            "Raw Data"
         ])
 
         with tab1:
@@ -432,7 +432,7 @@ def main():
                     display_comment_card(comment, i, "toxic")
                     st.markdown("<br>", unsafe_allow_html=True)
             else:
-                st.success("✅ No toxic comments detected!")
+                st.success("No toxic comments detected!")
 
         with tab4:
             st.markdown("### Most Engaging Comments (by likes)")
@@ -450,7 +450,7 @@ def main():
             # Download button
             csv = results_df.to_csv(index=False).encode('utf-8')
             st.download_button(
-                label="📥 Download CSV",
+                label="Download CSV",
                 data=csv,
                 file_name=f"sentiment_analysis_{datetime.now().strftime('%Y%m%d_%H%M%S')}.csv",
                 mime="text/csv",
@@ -459,7 +459,7 @@ def main():
 
         # Additional insights
         st.markdown("---")
-        st.markdown('<p class="sub-header">💡 Additional Insights</p>', unsafe_allow_html=True)
+        st.markdown('<p class="sub-header">Additional Insights</p>', unsafe_allow_html=True)
 
         col1, col2 = st.columns(2)
 
@@ -488,14 +488,14 @@ def main():
 
     elif not video_url:
         # Welcome screen
-        st.info("👈 Enter a YouTube video URL in the sidebar to get started!")
+        st.info("Enter a YouTube video URL in the sidebar to get started!")
 
         st.markdown("### Features")
         col1, col2, col3 = st.columns(3)
 
         with col1:
             st.markdown("""
-            #### 😊 Sentiment Analysis
+            #### Sentiment Analysis
             - Positive/Negative classification
             - Confidence scores
             - Overall sentiment trends
@@ -503,7 +503,7 @@ def main():
 
         with col2:
             st.markdown("""
-            #### 🎭 Emotion Detection
+            #### Emotion Detection
             - 7 emotion categories
             - Joy, anger, sadness, fear
             - Surprise, disgust, neutral
@@ -511,7 +511,7 @@ def main():
 
         with col3:
             st.markdown("""
-            #### ⚠️ Toxicity Detection
+            #### Toxicity Detection
             - Toxic content identification
             - Severity levels
             - Multiple categories
