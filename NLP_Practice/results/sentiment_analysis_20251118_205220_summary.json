@@ -1,0 +1,248 @@
+{
+  "video_url": "https://youtu.be/KPpouY3N6Vs?si=Mx3fWlxQvaqNv_T0",
+  "analysis_date": "2025-11-18T20:52:20.380051",
+  "statistics": {
+    "total_comments": 800,
+    "positive_count": 402,
+    "negative_count": 398,
+    "positive_percentage": 50.25,
+    "negative_percentage": 49.75,
+    "overall_sentiment": "SLIGHTLY POSITIVE",
+    "sentiment_score": 0.0329,
+    "average_confidence": 0.9218,
+    "most_positive": {
+      "text": "Its good to write songs that moves female audience....see the beauty",
+      "confidence": 0.9999
+    },
+    "most_negative": {
+      "text": "👇Drop a Like this sh*t😅 comment",
+      "confidence": 0.5041
+    },
+    "top_5_positive": [
+      {
+        "text": "Its good to write songs that moves female audience....see the beauty",
+        "confidence": 0.9999,
+        "author": "@kingsleymwitiwa9114"
+      },
+      {
+        "text": "Brilliant. Only rapper rated in this generation.",
+        "confidence": 0.9999,
+        "author": "@mohammedawais8699"
+      },
+      {
+        "text": "The fans really go with the flow,",
+        "confidence": 0.9999,
+        "author": "@NicolaWayse-x2l"
+      },
+      {
+        "text": "Cute",
+        "confidence": 0.9999,
+        "author": "@flowerr2462"
+      },
+      {
+        "text": "Best concert ever",
+        "confidence": 0.9999,
+        "author": "@NkongBright-j5o"
+      }
+    ],
+    "top_5_negative": [
+      {
+        "text": "The band sick",
+        "confidence": 0.9998,
+        "author": "@thelascopo"
+      },
+      {
+        "text": "Travis Scott is failed here.",
+        "confidence": 0.9997,
+        "author": "@istayakahamad8234"
+      },
+      {
+        "text": "It's carzy how they all sayed 🥷◾️ this is just racist.....",
+        "confidence": 0.9997,
+        "author": "@chiragpatel-nx6ys"
+      },
+      {
+        "text": "This is the most bullshit event I have seen on Earth, Roddy Ricch, you are an idiot",
+        "confidence": 0.9997,
+        "author": "@amytkashyap"
+      },
+      {
+        "text": "Bro america erased the history of seperating colors after they heared this",
+        "confidence": 0.9997,
+        "author": "@y.chebabhi829"
+      }
+    ],
+    "confidence_distribution": {
+      "high_confidence": 553,
+      "medium_confidence": 122,
+      "low_confidence": 125,
+      "high_confidence_pct": 69.12,
+      "medium_confidence_pct": 15.25,
+      "low_confidence_pct": 15.62
+    },
+    "emotion_distribution": {
+      "neutral": 492,
+      "joy": 101,
+      "surprise": 90,
+      "anger": 43,
+      "sadness": 33,
+      "disgust": 30,
+      "fear": 11
+    },
+    "dominant_emotion": "neutral",
+    "avg_text_length": 41.98,
+    "avg_word_count": 8.16,
+    "total_likes": 1332,
+    "avg_likes": 1.66,
+    "most_liked_comment": {
+      "text": "No crowd is better than UK’s. We really turn up!",
+      "likes": 267,
+      "sentiment": "POSITIVE"
+    },
+    "top_keywords": [
+      [
+        "crowd",
+        57
+      ],
+      [
+        "word",
+        54
+      ],
+      [
+        "song",
+        48
+      ],
+      [
+        "bro",
+        42
+      ],
+      [
+        "pass",
+        34
+      ],
+      [
+        "like",
+        33
+      ],
+      [
+        "better",
+        26
+      ],
+      [
+        "live",
+        26
+      ],
+      [
+        "here",
+        25
+      ],
+      [
+        "white",
+        25
+      ],
+      [
+        "racism",
+        24
+      ],
+      [
+        "people",
+        24
+      ],
+      [
+        "one",
+        22
+      ],
+      [
+        "love",
+        22
+      ],
+      [
+        "roddy",
+        22
+      ]
+    ],
+    "toxic_count": 49,
+    "toxic_percentage": 6.12,
+    "avg_toxicity_score": 0.073,
+    "most_toxic_comment": {
+      "text": "SHE SUCKIN IT, NO HAAAANDS",
+      "toxicity": 0.9936,
+      "sentiment": "NEGATIVE"
+    },
+    "top_5_toxic": [
+      {
+        "text": "SHE SUCKIN IT, NO HAAAANDS",
+        "toxicity": 0.9936,
+        "sentiment": "NEGATIVE",
+        "author": "@jabraun00"
+      },
+      {
+        "text": "This is the most bullshit event I have seen on Earth, Roddy Ricch, you are an idiot",
+        "toxicity": 0.9932,
+        "sentiment": "NEGATIVE",
+        "author": "@amytkashyap"
+      },
+      {
+        "text": "“Cuz I lay his ass down on my son on my daughter!!!!!!!” 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥",
+        "toxicity": 0.9921,
+        "sentiment": "NEGATIVE",
+        "author": "@tannerschwartz7040"
+      },
+      {
+        "text": "F*** mich fett 🔥🔥🔥",
+        "toxicity": 0.987,
+        "sentiment": "NEGATIVE",
+        "author": "@Slev_Kelevra"
+      },
+      {
+        "text": "Cut the crap",
+        "toxicity": 0.9818,
+        "sentiment": "NEGATIVE",
+        "author": "@LuckySingh-vl2zo"
+      }
+    ],
+    "toxicity_breakdown": {
+      "severe_toxicity": 0.0016,
+      "obscene": 0.0265,
+      "threat": 0.0015,
+      "insult": 0.0113,
+      "identity_hate": 0.0067
+    },
+    "engagement_patterns": {
+      "positive_avg_likes": 2.59,
+      "negative_avg_likes": 0.73
+    },
+    "top_5_engaging": [
+      {
+        "text": "No crowd is better than UK’s. We really turn up!",
+        "likes": 267,
+        "sentiment": "POSITIVE",
+        "author": "@A.jackz94"
+      },
+      {
+        "text": "Something about seeing a mass group of people in one spot harmonizing together no negativity just pure peace gives me a chill that runs through my body. A beautiful feeling.",
+        "likes": 242,
+        "sentiment": "POSITIVE",
+        "author": "@jarcii6215"
+      },
+      {
+        "text": "I was lucky enough to see him perform live. As soon as the box started playing everyone in the crowd popped and when the beat dropped every fan in the audience was singing word for word. Such an amazing experience",
+        "likes": 98,
+        "sentiment": "POSITIVE",
+        "author": "@nathansmith2955"
+      },
+      {
+        "text": "Bro 's aura in another level",
+        "likes": 79,
+        "sentiment": "POSITIVE",
+        "author": "@basilscaria8320"
+      },
+      {
+        "text": "Bro broke racism in 35 seconds",
+        "likes": 61,
+        "sentiment": "NEGATIVE",
+        "author": "@Callerid-c4l5r"
+      }
+    ]
+  }
+}

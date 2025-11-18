@@ -1,0 +1,23 @@
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+Pillow>=10.0.0
+reportlab>=4.0.0
+PyPDF2>=3.0.0
+
+# OneNote API
+msal>=1.24.0
+O365>=2.0.27
+
+# HTML rendering
+playwright>=1.40.0
+selenium>=4.15.0
+
+# GUI (optional - PyQt6 is an alternative, tkinter is built-in)
+# PyQt6>=6.6.0
+
+# Utilities
+python-dotenv>=1.0.0
+colorama>=0.4.6
+tqdm>=4.66.0

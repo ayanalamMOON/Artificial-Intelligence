@@ -1,0 +1,248 @@
+{
+  "video_url": "https://youtu.be/gCDM-QVPgDI?si=n4Bwf1OyHTKSpZjH",
+  "analysis_date": "2025-11-18T20:20:15.582224",
+  "statistics": {
+    "total_comments": 200,
+    "positive_count": 69,
+    "negative_count": 131,
+    "positive_percentage": 34.5,
+    "negative_percentage": 65.5,
+    "overall_sentiment": "NEGATIVE",
+    "sentiment_score": -0.2996,
+    "average_confidence": 0.9646,
+    "most_positive": {
+      "text": "such a good game",
+      "confidence": 0.9999
+    },
+    "most_negative": {
+      "text": "What’s about Dante ?",
+      "confidence": 0.5381
+    },
+    "top_5_positive": [
+      {
+        "text": "such a good game",
+        "confidence": 0.9999,
+        "author": "@sevenseveen1337"
+      },
+      {
+        "text": " @Cinemavigilante  Super Robot Wars. They also easily clear most fictional universes, rivaling marvel and DC.",
+        "confidence": 0.9998,
+        "author": "@MisterHeroman"
+      },
+      {
+        "text": "Ok",
+        "confidence": 0.9998,
+        "author": "@Krisdaboa-qh6po"
+      },
+      {
+        "text": "should read the Wes Penre Papers, nice piece of fiction",
+        "confidence": 0.9997,
+        "author": "@ZerefCifer707"
+      },
+      {
+        "text": "The 4 brave champions from castle crashers got him for sure in a fight.",
+        "confidence": 0.9997,
+        "author": "@ZTheSaint"
+      }
+    ],
+    "top_5_negative": [
+      {
+        "text": "I wish we'd get a Prototype 3 so bad",
+        "confidence": 0.9998,
+        "author": "@magnum_opus1179"
+      },
+      {
+        "text": "Oh. It's just basically a worse God Eater.",
+        "confidence": 0.9998,
+        "author": "@briansantos1700"
+      },
+      {
+        "text": "things in their are ridiculous especially if you know \"those who exist outside\" they can corrupt you just by knowing they exist, thats how ridiculous it is",
+        "confidence": 0.9997,
+        "author": "@JvenBillones"
+      },
+      {
+        "text": "I DO NOT want Hollywood anywhere near this IP!! Fuck NO",
+        "confidence": 0.9996,
+        "author": "@derick2488"
+      },
+      {
+        "text": "wait till this guy realises that mercer dies at the begining of prototype its just the virus being him the whole time lmao",
+        "confidence": 0.9996,
+        "author": "@XanScott-d9h"
+      }
+    ],
+    "confidence_distribution": {
+      "high_confidence": 166,
+      "medium_confidence": 30,
+      "low_confidence": 4,
+      "high_confidence_pct": 83.0,
+      "medium_confidence_pct": 15.0,
+      "low_confidence_pct": 2.0
+    },
+    "emotion_distribution": {
+      "neutral": 115,
+      "anger": 17,
+      "surprise": 17,
+      "disgust": 16,
+      "joy": 16,
+      "fear": 10,
+      "sadness": 9
+    },
+    "dominant_emotion": "neutral",
+    "avg_text_length": 130.9,
+    "avg_word_count": 24.12,
+    "total_likes": 290,
+    "avg_likes": 1.45,
+    "most_liked_comment": {
+      "text": "IF YOU WANNA SUGGEST VID TOPICS, JOIN THE DISCORD: https://discord.gg/r2vu82QHwW",
+      "likes": 231,
+      "sentiment": "NEGATIVE"
+    },
+    "top_keywords": [
+      [
+        "him",
+        37
+      ],
+      [
+        "prototype",
+        32
+      ],
+      [
+        "virus",
+        29
+      ],
+      [
+        "like",
+        27
+      ],
+      [
+        "about",
+        22
+      ],
+      [
+        "game",
+        22
+      ],
+      [
+        "his",
+        21
+      ],
+      [
+        "one",
+        19
+      ],
+      [
+        "even",
+        19
+      ],
+      [
+        "there",
+        19
+      ],
+      [
+        "fiction",
+        18
+      ],
+      [
+        "alex",
+        18
+      ],
+      [
+        "mercer",
+        18
+      ],
+      [
+        "show",
+        15
+      ],
+      [
+        "ability",
+        15
+      ]
+    ],
+    "toxic_count": 19,
+    "toxic_percentage": 9.5,
+    "avg_toxicity_score": 0.1088,
+    "most_toxic_comment": {
+      "text": "You're soo fucking cool dude. You could create your own reality if you wanted, just keep going, make videos, spread yourself all around the internet, make yourself heard. Dont let any judgement to block your path or who you are.",
+      "toxicity": 0.9954,
+      "sentiment": "POSITIVE"
+    },
+    "top_5_toxic": [
+      {
+        "text": "You're soo fucking cool dude. You could create your own reality if you wanted, just keep going, make videos, spread yourself all around the internet, make yourself heard. Dont let any judgement to block your path or who you are.",
+        "toxicity": 0.9954,
+        "sentiment": "POSITIVE",
+        "author": "@LuzinhaVerde"
+      },
+      {
+        "text": "Holy fucking peak. Yes YouTube show me more of this",
+        "toxicity": 0.9905,
+        "sentiment": "NEGATIVE",
+        "author": "@evilgoonthug"
+      },
+      {
+        "text": "I DO NOT want Hollywood anywhere near this IP!! Fuck NO",
+        "toxicity": 0.9899,
+        "sentiment": "NEGATIVE",
+        "author": "@derick2488"
+      },
+      {
+        "text": "Have GUTS, and Go BERSERK.",
+        "toxicity": 0.9737,
+        "sentiment": "NEGATIVE",
+        "author": "@زيزوالحلاوي-ف9ش"
+      },
+      {
+        "text": "Idk man my Maplestory adventurer would beat the shit out of all of these superheroes and villains",
+        "toxicity": 0.9524,
+        "sentiment": "NEGATIVE",
+        "author": "@glaciuski1178"
+      }
+    ],
+    "toxicity_breakdown": {
+      "severe_toxicity": 0.003,
+      "obscene": 0.0507,
+      "threat": 0.0052,
+      "insult": 0.0195,
+      "identity_hate": 0.0021
+    },
+    "engagement_patterns": {
+      "positive_avg_likes": 0.22,
+      "negative_avg_likes": 2.1
+    },
+    "top_5_engaging": [
+      {
+        "text": "IF YOU WANNA SUGGEST VID TOPICS, JOIN THE DISCORD: https://discord.gg/r2vu82QHwW",
+        "likes": 231,
+        "sentiment": "NEGATIVE",
+        "author": "@Cinemavigilante"
+      },
+      {
+        "text": "wait till this guy realises that mercer dies at the begining of prototype its just the virus being him the whole time lmao",
+        "likes": 13,
+        "sentiment": "NEGATIVE",
+        "author": "@XanScott-d9h"
+      },
+      {
+        "text": "​ @godgoji1993 coming soon",
+        "likes": 9,
+        "sentiment": "POSITIVE",
+        "author": "@Cinemavigilante"
+      },
+      {
+        "text": "Destroyah",
+        "likes": 8,
+        "sentiment": "NEGATIVE",
+        "author": "@godgoji1993"
+      },
+      {
+        "text": "​ @Cinemavigilante  Sad news Judy Loe the mother of Kate Beckinsale has passed away at age 78 due to cancer.  Rest In Peace Judy Loe (1947 to 2025) and thank you for raising such a beautiful and talented woman.",
+        "likes": 3,
+        "sentiment": "POSITIVE",
+        "author": "@peeweemaroske8619"
+      }
+    ]
+  }
+}

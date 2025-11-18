@@ -1,0 +1,22 @@
+{
+  "video_url": "https://youtu.be/8r_rPGmPMm0?si=vPodfKAGwp5RdhaH",
+  "analysis_date": "2025-11-18T18:14:29.600528",
+  "statistics": {
+    "total_comments": 500,
+    "positive_count": 156,
+    "negative_count": 344,
+    "positive_percentage": 31.2,
+    "negative_percentage": 68.8,
+    "overall_sentiment": "NEGATIVE",
+    "sentiment_score": -0.3738,
+    "average_confidence": 0.9706,
+    "most_positive": {
+      "text": "Great work.",
+      "confidence": 0.9999
+    },
+    "most_negative": {
+      "text": "Will you ever stop shoving Se7en in your videos? Its a great movie, don't get me wrong, but holy shit there's other dark movies than that",
+      "confidence": 0.5041
+    }
+  }
+}

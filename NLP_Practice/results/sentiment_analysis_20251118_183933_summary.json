@@ -1,0 +1,118 @@
+{
+  "video_url": "https://youtu.be/8r_rPGmPMm0?si=vPodfKAGwp5RdhaH",
+  "analysis_date": "2025-11-18T18:39:33.260926",
+  "statistics": {
+    "total_comments": 500,
+    "positive_count": 156,
+    "negative_count": 344,
+    "positive_percentage": 31.2,
+    "negative_percentage": 68.8,
+    "overall_sentiment": "NEGATIVE",
+    "sentiment_score": -0.3738,
+    "average_confidence": 0.9706,
+    "most_positive": {
+      "text": "Great work.",
+      "confidence": 0.9999
+    },
+    "most_negative": {
+      "text": "Will you ever stop shoving Se7en in your videos? Its a great movie, don't get me wrong, but holy shit there's other dark movies than that",
+      "confidence": 0.5041
+    },
+    "emotion_distribution": {
+      "neutral": 177,
+      "disgust": 93,
+      "anger": 55,
+      "surprise": 54,
+      "sadness": 50,
+      "joy": 44,
+      "fear": 27
+    },
+    "dominant_emotion": "neutral",
+    "avg_text_length": 157.53,
+    "avg_word_count": 28.95,
+    "total_likes": 862,
+    "avg_likes": 1.72,
+    "most_liked_comment": {
+      "text": "Next vid will be the final for the year. It'll be more venomous.\n\nWant to improve your creative writing? Want to write better books and movies than The Crow? Check out ProWritingAid, 20% off with code FILMENTO:  https://prowritingaid.com/?utm_source=youtube&utm_medium=referral&utm_campaign=Filmento&utm_content=",
+      "likes": 255,
+      "sentiment": "NEGATIVE"
+    },
+    "top_keywords": [
+      [
+        "movie",
+        189
+      ],
+      [
+        "crow",
+        117
+      ],
+      [
+        "like",
+        90
+      ],
+      [
+        "original",
+        82
+      ],
+      [
+        "one",
+        66
+      ],
+      [
+        "his",
+        64
+      ],
+      [
+        "about",
+        57
+      ],
+      [
+        "even",
+        54
+      ],
+      [
+        "there",
+        52
+      ],
+      [
+        "good",
+        46
+      ],
+      [
+        "bad",
+        44
+      ],
+      [
+        "eric",
+        44
+      ],
+      [
+        "him",
+        43
+      ],
+      [
+        "out",
+        42
+      ],
+      [
+        "story",
+        39
+      ]
+    ],
+    "toxic_count": 61,
+    "toxic_percentage": 12.2,
+    "avg_toxicity_score": 0.1303,
+    "most_toxic_comment": {
+      "text": "Remaking The Crow is like trying to remake The Outsiders or any other classic as big as they are. Always ends up fucking garbage.",
+      "toxicity": 0.9908,
+      "sentiment": "NEGATIVE"
+    },
+    "toxicity_breakdown": {
+      "severe_toxicity": 0.0025,
+      "obscene": 0.0688,
+      "threat": 0.0011,
+      "insult": 0.0293,
+      "identity_hate": 0.0057
+    }
+  }
+}

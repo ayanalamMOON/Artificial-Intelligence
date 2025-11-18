@@ -1,0 +1,248 @@
+{
+  "video_url": "https://youtu.be/gCDM-QVPgDI?si=n4Bwf1OyHTKSpZjH",
+  "analysis_date": "2025-11-18T20:23:37.317485",
+  "statistics": {
+    "total_comments": 600,
+    "positive_count": 232,
+    "negative_count": 368,
+    "positive_percentage": 38.67,
+    "negative_percentage": 61.33,
+    "overall_sentiment": "NEGATIVE",
+    "sentiment_score": -0.2288,
+    "average_confidence": 0.9563,
+    "most_positive": {
+      "text": "such a good game",
+      "confidence": 0.9999
+    },
+    "most_negative": {
+      "text": "The most op ability in some fiction. Yes, but not all of fiction. Look up Kumagawa Misogi from Medaka Box. He can just cause the virus not exist in the first place. Oh the virus is so fast that it can kill one shot him? Kumagawa Misogi can resurrect himself and erase/reverse all damage received.",
+      "confidence": 0.5146
+    },
+    "top_5_positive": [
+      {
+        "text": "such a good game",
+        "confidence": 0.9999,
+        "author": "@sevenseveen1337"
+      },
+      {
+        "text": "Greatest feeling of power in a videogame ever.",
+        "confidence": 0.9999,
+        "author": "@rKhael53"
+      },
+      {
+        "text": "Two words… All fiction. Thank you, thank you",
+        "confidence": 0.9999,
+        "author": "@PuppetsToxin"
+      },
+      {
+        "text": "Prototype to this day is my top 1 singleplayer game. I played it as a kid, I play it now, it's perfect",
+        "confidence": 0.9999,
+        "author": "@UnknownGrin"
+      },
+      {
+        "text": "No😂 these comments are hilarious",
+        "confidence": 0.9999,
+        "author": "@MegamanTheSecond"
+      }
+    ],
+    "top_5_negative": [
+      {
+        "text": "I wish we'd get a Prototype 3 so bad",
+        "confidence": 0.9998,
+        "author": "@magnum_opus1179"
+      },
+      {
+        "text": "Oh. It's just basically a worse God Eater.",
+        "confidence": 0.9998,
+        "author": "@briansantos1700"
+      },
+      {
+        "text": "lmao ? anyone in isekai obliterate him, dr manhattan is overkill.",
+        "confidence": 0.9998,
+        "author": "@r-resnet2841"
+      },
+      {
+        "text": "Maybe not a tv show maybe a movie cause their gonna ruin the show in 6 episodes",
+        "confidence": 0.9998,
+        "author": "@cameronwiseman8685"
+      },
+      {
+        "text": "...You've lost your skin privileges. C'mere.",
+        "confidence": 0.9998,
+        "author": "@TheDungDefender-z1k"
+      }
+    ],
+    "confidence_distribution": {
+      "high_confidence": 484,
+      "medium_confidence": 83,
+      "low_confidence": 33,
+      "high_confidence_pct": 80.67,
+      "medium_confidence_pct": 13.83,
+      "low_confidence_pct": 5.5
+    },
+    "emotion_distribution": {
+      "neutral": 368,
+      "surprise": 61,
+      "joy": 45,
+      "anger": 36,
+      "disgust": 36,
+      "sadness": 30,
+      "fear": 24
+    },
+    "dominant_emotion": "neutral",
+    "avg_text_length": 141.84,
+    "avg_word_count": 25.67,
+    "total_likes": 441,
+    "avg_likes": 0.74,
+    "most_liked_comment": {
+      "text": "IF YOU WANNA SUGGEST VID TOPICS, JOIN THE DISCORD: https://discord.gg/r2vu82QHwW",
+      "likes": 231,
+      "sentiment": "NEGATIVE"
+    },
+    "top_keywords": [
+      [
+        "like",
+        93
+      ],
+      [
+        "him",
+        93
+      ],
+      [
+        "prototype",
+        84
+      ],
+      [
+        "alex",
+        83
+      ],
+      [
+        "his",
+        82
+      ],
+      [
+        "even",
+        80
+      ],
+      [
+        "fiction",
+        68
+      ],
+      [
+        "game",
+        66
+      ],
+      [
+        "virus",
+        66
+      ],
+      [
+        "mercer",
+        62
+      ],
+      [
+        "ability",
+        61
+      ],
+      [
+        "about",
+        58
+      ],
+      [
+        "one",
+        58
+      ],
+      [
+        "power",
+        52
+      ],
+      [
+        "there",
+        47
+      ]
+    ],
+    "toxic_count": 41,
+    "toxic_percentage": 6.83,
+    "avg_toxicity_score": 0.089,
+    "most_toxic_comment": {
+      "text": "You're soo fucking cool dude. You could create your own reality if you wanted, just keep going, make videos, spread yourself all around the internet, make yourself heard. Dont let any judgement to block your path or who you are.",
+      "toxicity": 0.9954,
+      "sentiment": "POSITIVE"
+    },
+    "top_5_toxic": [
+      {
+        "text": "You're soo fucking cool dude. You could create your own reality if you wanted, just keep going, make videos, spread yourself all around the internet, make yourself heard. Dont let any judgement to block your path or who you are.",
+        "toxicity": 0.9954,
+        "sentiment": "POSITIVE",
+        "author": "@LuzinhaVerde"
+      },
+      {
+        "text": "After one minute, I listened to this guy can’t fucking do it what a lame ass",
+        "toxicity": 0.9952,
+        "sentiment": "NEGATIVE",
+        "author": "@BLAZING-420"
+      },
+      {
+        "text": "Nope Apparently according to Wikipedias and other official sources ben 10's stupid watch is the most broken fucking power in fiction😑💢",
+        "toxicity": 0.9948,
+        "sentiment": "NEGATIVE",
+        "author": "@roflminiwaffle2313"
+      },
+      {
+        "text": "Holy fucking peak. Yes YouTube show me more of this",
+        "toxicity": 0.9905,
+        "sentiment": "NEGATIVE",
+        "author": "@evilgoonthug"
+      },
+      {
+        "text": "Why the fuck this dude ideas and life is so damn similar to mine \nIs there a follow up after this video?",
+        "toxicity": 0.9903,
+        "sentiment": "NEGATIVE",
+        "author": "@AlonierZEX"
+      }
+    ],
+    "toxicity_breakdown": {
+      "severe_toxicity": 0.0028,
+      "obscene": 0.0428,
+      "threat": 0.0039,
+      "insult": 0.0169,
+      "identity_hate": 0.0015
+    },
+    "engagement_patterns": {
+      "positive_avg_likes": 0.25,
+      "negative_avg_likes": 1.04
+    },
+    "top_5_engaging": [
+      {
+        "text": "IF YOU WANNA SUGGEST VID TOPICS, JOIN THE DISCORD: https://discord.gg/r2vu82QHwW",
+        "likes": 231,
+        "sentiment": "NEGATIVE",
+        "author": "@Cinemavigilante"
+      },
+      {
+        "text": "0:37 gang why you looking like a",
+        "likes": 37,
+        "sentiment": "NEGATIVE",
+        "author": "@Slick_Slimey_Roiii"
+      },
+      {
+        "text": "5:20 his biggest weakness is probably people with very strong mental fortitude because if he is just the virus with a mind then when he assimilates people if their will is strong enough then logically there might be the risk of their mind taking over the mass and overwriting his",
+        "likes": 17,
+        "sentiment": "NEGATIVE",
+        "author": "@usefulbobcat"
+      },
+      {
+        "text": "Zaffy got you before you could comment...💔",
+        "likes": 14,
+        "sentiment": "NEGATIVE",
+        "author": "@Favouritegam"
+      },
+      {
+        "text": "wait till this guy realises that mercer dies at the begining of prototype its just the virus being him the whole time lmao",
+        "likes": 13,
+        "sentiment": "NEGATIVE",
+        "author": "@XanScott-d9h"
+      }
+    ]
+  }
+}

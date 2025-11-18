@@ -1,0 +1,22 @@
+{
+  "video_url": "https://youtu.be/eVX7Rosqw5E?si=iBpEFxu8bvRC8sgG",
+  "analysis_date": "2025-11-18T18:12:45.892534",
+  "statistics": {
+    "total_comments": 27,
+    "positive_count": 15,
+    "negative_count": 12,
+    "positive_percentage": 55.56,
+    "negative_percentage": 44.44,
+    "overall_sentiment": "SLIGHTLY POSITIVE",
+    "sentiment_score": 0.1069,
+    "average_confidence": 0.9551,
+    "most_positive": {
+      "text": "Good evening 🎉😊😊😊❤❤❤❤❤❤❤",
+      "confidence": 0.9999
+    },
+    "most_negative": {
+      "text": "NTR moment 😂",
+      "confidence": 0.5945
+    }
+  }
+}
