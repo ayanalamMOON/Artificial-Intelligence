@@ -1,0 +1,248 @@
+{
+  "video_url": "https://youtu.be/Kj_tFQunxQM?si=BcqYvovqo5ikSLE-",
+  "analysis_date": "2025-11-19T09:37:35.796128",
+  "statistics": {
+    "total_comments": 500,
+    "positive_count": 170,
+    "negative_count": 330,
+    "positive_percentage": 34.0,
+    "negative_percentage": 66.0,
+    "overall_sentiment": "NEGATIVE",
+    "sentiment_score": -0.3061,
+    "average_confidence": 0.95,
+    "most_positive": {
+      "text": "UNTILL... hahaha,I love it!",
+      "confidence": 0.9999
+    },
+    "most_negative": {
+      "text": "5 hi😢",
+      "confidence": 0.5259
+    },
+    "top_5_positive": [
+      {
+        "text": "UNTILL... hahaha,I love it!",
+        "confidence": 0.9999,
+        "author": "@nanaowusuachaw9465"
+      },
+      {
+        "text": "Unique love story!",
+        "confidence": 0.9999,
+        "author": "@thecasevault2025"
+      },
+      {
+        "text": "This is so entertaining LOL",
+        "confidence": 0.9999,
+        "author": "@kaisouseru2466"
+      },
+      {
+        "text": "Hi! I’m from Mexico and I’m learning English with your stories. Love them!",
+        "confidence": 0.9999,
+        "author": "@nancycyyy"
+      },
+      {
+        "text": "Crazy chik seks is great!!",
+        "confidence": 0.9999,
+        "author": "@YTInnovativeSolution"
+      }
+    ],
+    "top_5_negative": [
+      {
+        "text": "Dip your wick in crazy, what is the worst that can happen????",
+        "confidence": 0.9998,
+        "author": "@vladimpaler3498"
+      },
+      {
+        "text": "Crazy and hot are the worst kind",
+        "confidence": 0.9998,
+        "author": "@Miki99432"
+      },
+      {
+        "text": "Poor Travis this is sad.",
+        "confidence": 0.9998,
+        "author": "@lonwillis783"
+      },
+      {
+        "text": "Idiot take",
+        "confidence": 0.9998,
+        "author": "@vinceperrotta2763"
+      },
+      {
+        "text": "And soooooooooooooooooooooo this is the worst thing iv ever seen 🤬😡👹👺🛌",
+        "confidence": 0.9998,
+        "author": "@NormaMartinez-p4n"
+      }
+    ],
+    "confidence_distribution": {
+      "high_confidence": 397,
+      "medium_confidence": 66,
+      "low_confidence": 37,
+      "high_confidence_pct": 79.4,
+      "medium_confidence_pct": 13.2,
+      "low_confidence_pct": 7.4
+    },
+    "emotion_distribution": {
+      "neutral": 191,
+      "anger": 89,
+      "disgust": 58,
+      "sadness": 56,
+      "surprise": 51,
+      "joy": 31,
+      "fear": 24
+    },
+    "dominant_emotion": "neutral",
+    "avg_text_length": 59.8,
+    "avg_word_count": 11.47,
+    "total_likes": 2426,
+    "avg_likes": 4.85,
+    "most_liked_comment": {
+      "text": "The lesson is to avoid dating insane people like this.",
+      "likes": 629,
+      "sentiment": "POSITIVE"
+    },
+    "top_keywords": [
+      [
+        "her",
+        115
+      ],
+      [
+        "crazy",
+        45
+      ],
+      [
+        "him",
+        35
+      ],
+      [
+        "like",
+        34
+      ],
+      [
+        "don",
+        31
+      ],
+      [
+        "his",
+        29
+      ],
+      [
+        "jodi",
+        29
+      ],
+      [
+        "travis",
+        24
+      ],
+      [
+        "guy",
+        23
+      ],
+      [
+        "good",
+        21
+      ],
+      [
+        "story",
+        21
+      ],
+      [
+        "fix",
+        20
+      ],
+      [
+        "break",
+        20
+      ],
+      [
+        "your",
+        19
+      ],
+      [
+        "date",
+        18
+      ]
+    ],
+    "toxic_count": 95,
+    "toxic_percentage": 19.0,
+    "avg_toxicity_score": 0.2124,
+    "most_toxic_comment": {
+      "text": "And this why fellas stop think with your dick cause bro kept fuck her and  he literally ignore the red flag and her plan was just kill him and leave, now she going died in prison, she could just move on like a normal person",
+      "toxicity": 0.9963,
+      "sentiment": "NEGATIVE"
+    },
+    "top_5_toxic": [
+      {
+        "text": "And this why fellas stop think with your dick cause bro kept fuck her and  he literally ignore the red flag and her plan was just kill him and leave, now she going died in prison, she could just move on like a normal person",
+        "toxicity": 0.9963,
+        "sentiment": "NEGATIVE",
+        "author": "@SoldierSpiderx"
+      },
+      {
+        "text": "funny, i thought Jody was the guys name that's fuckin your ole lady while your locked up.....",
+        "toxicity": 0.994,
+        "sentiment": "POSITIVE",
+        "author": "@thehairywoodsman5644"
+      },
+      {
+        "text": "I fucking hate that shit",
+        "toxicity": 0.994,
+        "sentiment": "NEGATIVE",
+        "author": "@G.C.O.D"
+      },
+      {
+        "text": "He is a shitty boyfriend and she is a whack job of a gf! Perfect for each other. 😅",
+        "toxicity": 0.9869,
+        "sentiment": "NEGATIVE",
+        "author": "@MisbehavedLady"
+      },
+      {
+        "text": "if she's hot then, why the fuck not?",
+        "toxicity": 0.9856,
+        "sentiment": "NEGATIVE",
+        "author": "@ICHadess"
+      }
+    ],
+    "toxicity_breakdown": {
+      "severe_toxicity": 0.0054,
+      "obscene": 0.0724,
+      "threat": 0.0181,
+      "insult": 0.0664,
+      "identity_hate": 0.0078
+    },
+    "engagement_patterns": {
+      "positive_avg_likes": 5.92,
+      "negative_avg_likes": 4.3
+    },
+    "top_5_engaging": [
+      {
+        "text": "The lesson is to avoid dating insane people like this.",
+        "likes": 629,
+        "sentiment": "POSITIVE",
+        "author": "@carlajakobm5i"
+      },
+      {
+        "text": "When a hypocrite dates a psycho stalker. He wanted to have his cake and eat it too until he met the one who would not play his game by his rules.",
+        "likes": 407,
+        "sentiment": "NEGATIVE",
+        "author": "@eangelful"
+      },
+      {
+        "text": "This guy did not deserve to die but he did not do himself any favours either",
+        "likes": 258,
+        "sentiment": "NEGATIVE",
+        "author": "@PH-ks6qg"
+      },
+      {
+        "text": "why did bro keep smashing her if he didn't like her? just lead her on for nothing knowing that she's the jealous type. You're got to be a lot wiser.",
+        "likes": 237,
+        "sentiment": "NEGATIVE",
+        "author": "@michaelb4833"
+      },
+      {
+        "text": "The guy is a jerk too.\nWhy the heck was he leading his ex on by smashing with her all the time?\n\nThat being said, he didn’t deserve to get murdered like that, and it’s good that Justice was served.",
+        "likes": 144,
+        "sentiment": "POSITIVE",
+        "author": "@marvintran7813"
+      }
+    ]
+  }
+}

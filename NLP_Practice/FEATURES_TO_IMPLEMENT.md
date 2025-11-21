@@ -803,7 +803,6 @@ class Comment(Base):
     sentiment = Column(String)
     confidence = Column(Float)
 ```
-
 **Dependencies:**
 - SQLAlchemy>=2.0.0
 - alembic for migrations
