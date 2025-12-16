@@ -37,7 +37,7 @@ if response.status_code == 200:
     print(f"Mail: {user.get('mail')}")
     print(f"User Type: {user.get('userType', 'Member')}")
     print(f"Account Enabled: {user.get('accountEnabled')}")
-    
+
     # Check if guest/external
     upn = user.get('userPrincipalName', '')
     if '#EXT#' in upn:

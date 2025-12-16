@@ -1,0 +1,626 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{forest}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\usetikzlibrary{trees,positioning,arrows,shapes,calc}
+
+\title{\textbf{Artificial Intelligence Study Material\\Adversarial Search Algorithms}}
+\author{AI Syllabus Preparation}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{Introduction to Adversarial Search}
+
+Adversarial search algorithms are used in competitive environments where two or more agents have conflicting goals. Unlike standard search problems where we seek an optimal path to a goal, adversarial search deals with situations where an opponent is actively trying to prevent us from achieving our goals.
+
+\subsection{Key Characteristics}
+\begin{itemize}
+    \item \textbf{Multi-agent environment}: Two or more players
+    \item \textbf{Zero-sum games}: One player's gain is another's loss
+    \item \textbf{Perfect information}: Both players can see the entire game state
+    \item \textbf{Deterministic}: No chance elements (in basic versions)
+\end{itemize}
+
+\subsection{Applications}
+\begin{itemize}
+    \item Chess, Checkers, Go
+    \item Tic-Tac-Toe
+    \item Game theory and decision making
+    \item Resource allocation problems
+\end{itemize}
+
+\newpage
+\section{Minimax Algorithm}
+
+\subsection{Concept}
+The Minimax algorithm is a decision-making algorithm used in two-player zero-sum games. It assumes both players play optimally:
+\begin{itemize}
+    \item \textbf{MAX player}: Tries to maximize the score
+    \item \textbf{MIN player}: Tries to minimize the score
+\end{itemize}
+
+\subsection{Algorithm}
+\begin{algorithm}
+\caption{Minimax Algorithm}
+\begin{algorithmic}[1]
+\Function{Minimax}{state, depth, isMaximizingPlayer}
+    \If{depth = 0 OR state is terminal}
+        \State \Return evaluate(state)
+    \EndIf
+
+    \If{isMaximizingPlayer}
+        \State maxEval $\gets -\infty$
+        \For{each child of state}
+            \State eval $\gets$ \Call{Minimax}{child, depth-1, FALSE}
+            \State maxEval $\gets$ max(maxEval, eval)
+        \EndFor
+        \State \Return maxEval
+    \Else
+        \State minEval $\gets +\infty$
+        \For{each child of state}
+            \State eval $\gets$ \Call{Minimax}{child, depth-1, TRUE}
+            \State minEval $\gets$ min(minEval, eval)
+        \EndFor
+        \State \Return minEval
+    \EndIf
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Minimax Tree Example}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[
+    level 1/.style={sibling distance=4cm, level distance=1.5cm},
+    level 2/.style={sibling distance=2cm, level distance=1.5cm},
+    level 3/.style={sibling distance=1cm, level distance=1.5cm},
+    max/.style={circle, draw=blue!50, fill=blue!20, thick, minimum size=8mm},
+    min/.style={circle, draw=red!50, fill=red!20, thick, minimum size=8mm},
+    leaf/.style={rectangle, draw=green!50, fill=green!20, thick, minimum size=8mm}
+]
+
+\node[max] {3}
+    child {node[min] {3}
+        child {node[leaf] {3}}
+        child {node[leaf] {12}}
+        child {node[leaf] {8}}
+    }
+    child {node[min] {2}
+        child {node[leaf] {2}}
+        child {node[leaf] {4}}
+        child {node[leaf] {6}}
+    }
+    child {node[min] {14}
+        child {node[leaf] {14}}
+        child {node[leaf] {5}}
+        child {node[leaf] {2}}
+    };
+
+\node[below=0.1cm of current bounding box.south] {
+    \begin{tabular}{ccc}
+        \textcolor{blue}{MAX nodes (circles)} &
+        \textcolor{red}{MIN nodes (circles)} &
+        \textcolor{green!50!black}{Terminal nodes (rectangles)}
+    \end{tabular}
+};
+
+\end{tikzpicture}
+\caption{Minimax Tree: MAX chooses maximum, MIN chooses minimum}
+\end{figure}
+
+\subsection{Properties of Minimax}
+\begin{itemize}
+    \item \textbf{Completeness}: Yes, if the tree is finite
+    \item \textbf{Optimality}: Yes, against an optimal opponent
+    \item \textbf{Time Complexity}: $O(b^m)$ where $b$ is branching factor, $m$ is maximum depth
+    \item \textbf{Space Complexity}: $O(bm)$ for depth-first exploration
+\end{itemize}
+
+\newpage
+\section{Alpha-Beta Pruning}
+
+\subsection{Motivation}
+Minimax explores all nodes in the game tree, which is computationally expensive. Alpha-Beta pruning reduces the number of nodes evaluated by eliminating branches that cannot affect the final decision.
+
+\subsection{Key Concepts}
+\begin{itemize}
+    \item \textbf{Alpha ($\alpha$)}: Best value (highest) that MAX can guarantee
+    \item \textbf{Beta ($\beta$)}: Best value (lowest) that MIN can guarantee
+    \item \textbf{Pruning condition}: If $\alpha \geq \beta$, prune the remaining branches
+\end{itemize}
+
+\subsection{Algorithm}
+\begin{algorithm}
+\caption{Alpha-Beta Pruning}
+\begin{algorithmic}[1]
+\Function{AlphaBeta}{state, depth, $\alpha$, $\beta$, isMaximizingPlayer}
+    \If{depth = 0 OR state is terminal}
+        \State \Return evaluate(state)
+    \EndIf
+
+    \If{isMaximizingPlayer}
+        \State maxEval $\gets -\infty$
+        \For{each child of state}
+            \State eval $\gets$ \Call{AlphaBeta}{child, depth-1, $\alpha$, $\beta$, FALSE}
+            \State maxEval $\gets$ max(maxEval, eval)
+            \State $\alpha \gets$ max($\alpha$, eval)
+            \If{$\beta \leq \alpha$}
+                \State \textbf{break} \Comment{Beta cutoff}
+            \EndIf
+        \EndFor
+        \State \Return maxEval
+    \Else
+        \State minEval $\gets +\infty$
+        \For{each child of state}
+            \State eval $\gets$ \Call{AlphaBeta}{child, depth-1, $\alpha$, $\beta$, TRUE}
+            \State minEval $\gets$ min(minEval, eval)
+            \State $\beta \gets$ min($\beta$, eval)
+            \If{$\beta \leq \alpha$}
+                \State \textbf{break} \Comment{Alpha cutoff}
+            \EndIf
+        \EndFor
+        \State \Return minEval
+    \EndIf
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Alpha-Beta Pruning Example}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[
+    level 1/.style={sibling distance=4cm, level distance=1.5cm},
+    level 2/.style={sibling distance=2cm, level distance=1.5cm},
+    level 3/.style={sibling distance=1cm, level distance=1.5cm},
+    max/.style={circle, draw=blue!50, fill=blue!20, thick, minimum size=8mm},
+    min/.style={circle, draw=red!50, fill=red!20, thick, minimum size=8mm},
+    leaf/.style={rectangle, draw=green!50, fill=green!20, thick, minimum size=8mm},
+    pruned/.style={rectangle, draw=gray!50, fill=gray!20, thick, minimum size=8mm, dashed}
+]
+
+\node[max] {3}
+    child {node[min] {3}
+        child {node[leaf] {3}}
+        child {node[leaf] {12}}
+        child {node[leaf] {8}}
+    }
+    child {node[min] {2}
+        child {node[leaf] {2}}
+        child {node[pruned] {X}}
+        child {node[pruned] {X}}
+    }
+    child {node[min] {$\geq$3}
+        child {node[leaf] {14}}
+        child {node[pruned] {X}}
+        child {node[pruned] {X}}
+    };
+
+\node[below=0.1cm of current bounding box.south] {
+    Pruned nodes marked with X (dashed) - not evaluated
+};
+
+\end{tikzpicture}
+\caption{Alpha-Beta Pruning: Eliminating unnecessary branches}
+\end{figure}
+
+\subsection{Pruning Rules}
+\begin{enumerate}
+    \item \textbf{At MAX node}: Prune if $\alpha \geq \beta$ (we found a better or equal alternative)
+    \item \textbf{At MIN node}: Prune if $\beta \leq \alpha$ (opponent found a better or equal alternative)
+\end{enumerate}
+
+\subsection{Properties of Alpha-Beta}
+\begin{itemize}
+    \item \textbf{Completeness}: Yes, same as minimax
+    \item \textbf{Optimality}: Yes, returns same result as minimax
+    \item \textbf{Best-case Time Complexity}: $O(b^{m/2})$ (perfect ordering)
+    \item \textbf{Worst-case Time Complexity}: $O(b^m)$ (poor ordering)
+    \item \textbf{Space Complexity}: $O(bm)$
+\end{itemize}
+
+\textbf{Performance Gain}: With perfect move ordering, alpha-beta can search twice as deep as minimax in the same time!
+
+\newpage
+\section{Problem Examples}
+
+\subsection{Water Jug Problem}
+
+\subsubsection{Problem Statement}
+You have two jugs:
+\begin{itemize}
+    \item Jug A: 4-liter capacity
+    \item Jug B: 3-liter capacity
+\end{itemize}
+
+\textbf{Goal}: Measure exactly 2 liters using only these jugs.
+
+\textbf{Operations allowed}:
+\begin{enumerate}
+    \item Fill a jug completely
+    \item Empty a jug completely
+    \item Pour from one jug to another until source is empty or destination is full
+\end{enumerate}
+
+\subsubsection{State Representation}
+State = (a, b) where:
+\begin{itemize}
+    \item a = amount in Jug A (0 $\leq$ a $\leq$ 4)
+    \item b = amount in Jug B (0 $\leq$ b $\leq$ 3)
+\end{itemize}
+
+Initial State: (0, 0)\\
+Goal State: (2, n) or (n, 2) where n is any valid amount
+
+\subsubsection{Solution Path}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[
+    node distance=2cm,
+    state/.style={rectangle, draw=blue!50, fill=blue!10, thick, minimum width=2cm, minimum height=1cm, align=center}
+]
+
+\node[state] (s0) {(0, 0)\\Start};
+\node[state, right of=s0] (s1) {(0, 3)\\Fill B};
+\node[state, right of=s1] (s2) {(3, 0)\\Pour B→A};
+\node[state, below of=s2] (s3) {(3, 3)\\Fill B};
+\node[state, left of=s3] (s4) {(4, 2)\\Pour B→A};
+\node[state, left of=s4] (s5) {(0, 2)\\Empty A};
+
+\draw[->, thick] (s0) -- (s1);
+\draw[->, thick] (s1) -- (s2);
+\draw[->, thick] (s2) -- (s3);
+\draw[->, thick] (s3) -- (s4);
+\draw[->, thick] (s4) -- (s5);
+
+\node[draw=red!50, fill=red!10, thick, minimum width=1.5cm, minimum height=0.8cm] at (s5.south) [below=0.3cm] {\textbf{GOAL}};
+
+\end{tikzpicture}
+\caption{Water Jug Problem: Solution Path}
+\end{figure}
+
+\subsubsection{State Space Diagram}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=0.8]
+    % Draw grid
+    \draw[step=1cm,gray,very thin] (0,0) grid (5,4);
+
+    % Draw axes
+    \draw[thick,->] (0,0) -- (5.5,0) node[anchor=north] {Jug A (4L)};
+    \draw[thick,->] (0,0) -- (0,4.5) node[anchor=east] {Jug B (3L)};
+
+    % Mark some states
+    \fill[blue] (0,0) circle (0.15) node[below left] {Start};
+    \fill[red] (2,0) circle (0.15) node[below] {Goal};
+    \fill[red] (2,1) circle (0.15);
+    \fill[red] (2,2) circle (0.15);
+    \fill[red] (2,3) circle (0.15);
+
+    % Draw solution path
+    \draw[thick, blue, ->] (0,0) -- (0,3);
+    \draw[thick, blue, ->] (0,3) -- (3,0);
+    \draw[thick, blue, ->] (3,0) -- (3,3);
+    \draw[thick, blue, ->] (3,3) -- (4,2);
+    \draw[thick, blue, ->] (4,2) -- (0,2);
+    \draw[thick, blue, ->] (0,2) -- (2,0);
+
+    % Labels
+    \foreach \x in {0,1,2,3,4}
+        \node at (\x,-0.3) {\tiny \x};
+    \foreach \y in {0,1,2,3}
+        \node at (-0.3,\y) {\tiny \y};
+\end{tikzpicture}
+\caption{State Space: All possible (A, B) configurations}
+\end{figure}
+
+\newpage
+\subsection{Chess - Minimax Application}
+
+\subsubsection{Chess as Adversarial Search}
+Chess is a perfect example of adversarial search where:
+\begin{itemize}
+    \item \textbf{Two players}: White (MAX) and Black (MIN)
+    \item \textbf{Zero-sum}: One player's advantage is the other's disadvantage
+    \item \textbf{Perfect information}: Both players see the entire board
+    \item \textbf{Large branching factor}: Average $b \approx 35$ moves per position
+    \item \textbf{Deep game tree}: Average game length $\approx 40$ moves
+\end{itemize}
+
+\subsubsection{Evaluation Function}
+Since we cannot search to the end of the game, we use an evaluation function:
+
+$$
+eval(state) = w_1 \cdot material + w_2 \cdot mobility + w_3 \cdot position + \ldots
+$$
+
+Common factors:
+\begin{itemize}
+    \item \textbf{Material}: Piece values (Pawn=1, Knight=3, Bishop=3, Rook=5, Queen=9)
+    \item \textbf{Mobility}: Number of legal moves available
+    \item \textbf{Position}: Control of center, king safety, pawn structure
+    \item \textbf{Development}: Piece activity in early game
+\end{itemize}
+
+\subsubsection{Simple Chess Position Example}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=0.8]
+    % Chess board - draw all white squares first
+    \fill[white] (0,0) rectangle (8,8);
+
+    % Draw dark squares
+    \foreach \x in {0,2,4,6} {
+        \foreach \y in {0,2,4,6} {
+            \fill[gray!30] (\x,\y) rectangle (\x+1,\y+1);
+        }
+    }
+    \foreach \x in {1,3,5,7} {
+        \foreach \y in {1,3,5,7} {
+            \fill[gray!30] (\x,\y) rectangle (\x+1,\y+1);
+        }
+    }
+
+    % Draw grid
+    \draw[thick] (0,0) grid (8,8);
+
+    % Simplified position (using text labels)
+    \node at (0.5, 7.5) {\Large bR};
+    \node at (4.5, 7.5) {\Large bK};
+    \node at (7.5, 7.5) {\Large bR};
+
+    \node at (3.5, 4.5) {\Large WQ};
+
+    \node at (0.5, 0.5) {\Large WR};
+    \node at (4.5, 0.5) {\Large WK};
+    \node at (7.5, 0.5) {\Large WR};
+
+    % Board labels
+    \foreach \x/\label in {0/a,1/b,2/c,3/d,4/e,5/f,6/g,7/h}
+        \node at (\x+0.5,-0.5) {\small \label};
+    \foreach \y/\label in {0/1,1/2,2/3,3/4,4/5,5/6,6/7,7/8}
+        \node at (-0.5,\y+0.5) {\small \label};
+
+\end{tikzpicture}
+\caption{Simplified Chess Position: White to move (WK=White King, WQ=White Queen, WR=White Rook, bK=Black King, bR=Black Rook)}
+\end{figure}
+
+\subsubsection{Minimax in Chess}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[
+    level 1/.style={sibling distance=5cm, level distance=2cm},
+    level 2/.style={sibling distance=2.5cm, level distance=2cm},
+    max/.style={circle, draw=blue!50, fill=blue!20, thick, minimum size=1cm, align=center},
+    min/.style={circle, draw=red!50, fill=red!20, thick, minimum size=1cm, align=center},
+    leaf/.style={circle, draw=green!50, fill=green!20, thick, minimum size=8mm}
+]
+
+\node[max] {MAX}
+    child {node[min] {MIN}
+        child {node[leaf] {+5} edge from parent node[left] {\tiny capture}}
+        child {node[leaf] {-2} edge from parent node[right] {\tiny defend}}
+        edge from parent node[left] {\tiny Qd5+}
+    }
+    child {node[min] {MIN}
+        child {node[leaf] {+3} edge from parent node[left] {\tiny exchange}}
+        child {node[leaf] {+1} edge from parent node[right] {\tiny retreat}}
+        edge from parent node[midway, right] {\tiny Qe5}
+    }
+    child {node[min] {MIN}
+        child {node[leaf] {0} edge from parent node[left] {\tiny equal}}
+        child {node[leaf] {+2} edge from parent node[right] {\tiny pressure}}
+        edge from parent node[right] {\tiny Qf5}
+    };
+
+\end{tikzpicture}
+\caption{Chess Move Tree: White (MAX) considers different queen moves}
+\end{figure}
+
+\newpage
+\subsection{8-Puzzle (Tiles Problem)}
+
+\subsubsection{Problem Description}
+The 8-puzzle consists of a 3×3 grid with 8 numbered tiles and one empty space. The goal is to rearrange the tiles to match a target configuration.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=0.8]
+    % Initial State
+    \begin{scope}
+    \draw[thick] (0,0) grid (3,3);
+    \node at (0.5,2.5) {\Large 1};
+    \node at (1.5,2.5) {\Large 2};
+    \node at (2.5,2.5) {\Large 3};
+    \node at (0.5,1.5) {\Large 4};
+    \node at (1.5,1.5) {\Large 6};
+    \node at (2.5,1.5) {\Large 8};
+    \node at (0.5,0.5) {\Large 7};
+    \node at (1.5,0.5) {\Large 5};
+    \node[fill=gray!30] at (2.5,0.5) {};
+    \node at (1.5,-0.5) {\textbf{Initial State}};
+    \end{scope}
+
+    % Arrow
+    \draw[->, ultra thick] (3.5,1.5) -- (5,1.5);
+
+    % Goal State
+    \begin{scope}[shift={(5.5,0)}]
+    \draw[thick] (0,0) grid (3,3);
+    \node at (0.5,2.5) {\Large 1};
+    \node at (1.5,2.5) {\Large 2};
+    \node at (2.5,2.5) {\Large 3};
+    \node at (0.5,1.5) {\Large 4};
+    \node at (1.5,1.5) {\Large 5};
+    \node at (2.5,1.5) {\Large 6};
+    \node at (0.5,0.5) {\Large 7};
+    \node at (1.5,0.5) {\Large 8};
+    \node[fill=gray!30] at (2.5,0.5) {};
+    \node at (1.5,-0.5) {\textbf{Goal State}};
+    \end{scope}
+\end{tikzpicture}
+\caption{8-Puzzle: Initial and Goal States}
+\end{figure}
+
+\subsubsection{State Representation}
+\begin{itemize}
+    \item \textbf{State}: 3×3 matrix of numbers 0-8 (0 represents empty)
+    \item \textbf{Actions}: Move blank up, down, left, or right
+    \item \textbf{Branching factor}: 2-4 (depending on blank position)
+\end{itemize}
+
+\subsubsection{Search Tree Example}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[
+    level 1/.style={sibling distance=4cm, level distance=2.5cm},
+    level 2/.style={sibling distance=2cm, level distance=2.5cm},
+    state/.style={rectangle, draw=blue!50, thick, minimum width=1.5cm, minimum height=1.5cm}
+]
+
+\node[state] {
+    \begin{tabular}{|c|c|c|}
+    \hline
+    1 & 2 & 3 \\ \hline
+    4 & 6 & 8 \\ \hline
+    7 & 5 &  \\ \hline
+    \end{tabular}
+}
+child {node[state] {
+    \begin{tabular}{|c|c|c|}
+    \hline
+    1 & 2 & 3 \\ \hline
+    4 & 6 &  \\ \hline
+    7 & 5 & 8 \\ \hline
+    \end{tabular}
+} edge from parent node[left] {\tiny right}}
+child {node[state] {
+    \begin{tabular}{|c|c|c|}
+    \hline
+    1 & 2 & 3 \\ \hline
+    4 & 6 & 8 \\ \hline
+    7 &  & 5 \\ \hline
+    \end{tabular}
+} edge from parent node[right] {\tiny left}}
+child {node[state] {
+    \begin{tabular}{|c|c|c|}
+    \hline
+    1 & 2 & 3 \\ \hline
+    4 &  & 8 \\ \hline
+    7 & 6 & 5 \\ \hline
+    \end{tabular}
+} edge from parent node[right] {\tiny down}};
+
+\end{tikzpicture}
+\caption{8-Puzzle: Search tree showing possible moves from initial state}
+\end{figure}
+
+\subsubsection{Heuristic Functions}
+For informed search (A*), we use heuristics:
+
+\textbf{1. Manhattan Distance:}
+$$
+h_1(n) = \sum_{i=1}^{8} |x_i - x_{goal}| + |y_i - y_{goal}|
+$$
+
+\textbf{2. Misplaced Tiles:}
+$$
+h_2(n) = \text{number of tiles not in goal position}
+$$
+
+\textbf{Example calculation for initial state:}
+\begin{itemize}
+    \item Tile 6 should be at (2,1), currently at (1,1): distance = 1
+    \item Tile 8 should be at (1,0), currently at (2,1): distance = 2
+    \item Tile 5 should be at (1,1), currently at (1,0): distance = 1
+    \item Manhattan distance = 1 + 2 + 1 = 4
+\end{itemize}
+
+\newpage
+\section{Comparison Table}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Property} & \textbf{Minimax} & \textbf{Alpha-Beta} & \textbf{Search Type} \\
+\hline
+Complete & Yes & Yes & DFS/BFS \\
+\hline
+Optimal & Yes & Yes & Depends \\
+\hline
+Time Complexity & $O(b^m)$ & $O(b^{m/2})$ best & Varies \\
+\hline
+Space Complexity & $O(bm)$ & $O(bm)$ & Varies \\
+\hline
+Game Tree & Full & Pruned & N/A \\
+\hline
+Use Case & Small games & Large games & All problems \\
+\hline
+\end{tabular}
+\caption{Algorithm Comparison}
+\end{table}
+
+\section{Key Takeaways}
+
+\subsection{Minimax}
+\begin{itemize}
+    \item Explores entire game tree
+    \item Assumes optimal play by both players
+    \item MAX maximizes utility, MIN minimizes it
+    \item Guaranteed to find optimal move
+    \item Computationally expensive for deep trees
+\end{itemize}
+
+\subsection{Alpha-Beta Pruning}
+\begin{itemize}
+    \item Optimization of minimax
+    \item Eliminates branches that won't affect final decision
+    \item Returns same result as minimax
+    \item Can double effective search depth
+    \item Move ordering critical for best performance
+\end{itemize}
+
+\subsection{Problem-Solving Strategies}
+\begin{itemize}
+    \item \textbf{State representation}: Define clear, complete states
+    \item \textbf{Operators}: Define all legal actions
+    \item \textbf{Goal test}: Specify termination condition
+    \item \textbf{Heuristics}: Use domain knowledge to guide search
+    \item \textbf{Trade-offs}: Balance completeness, optimality, and efficiency
+\end{itemize}
+
+\section{Practice Problems}
+
+\begin{enumerate}
+    \item Apply minimax to a Tic-Tac-Toe position and determine the optimal move
+    \item Calculate how many nodes are pruned using alpha-beta on a given game tree
+    \item Solve the 4-gallon, 3-gallon jug problem to measure exactly 2 gallons
+    \item Calculate Manhattan distance for a given 8-puzzle configuration
+    \item Implement alpha-beta pruning with different move orderings and compare performance
+    \item Design an evaluation function for a simplified chess position
+\end{enumerate}
+
+\end{document}
